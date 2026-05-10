@@ -1,0 +1,26 @@
+# Core
+node_modules/
+.next/
+coverage/
+.DS_Store
+
+# Environment
+.env*
+!.env.example
+
+# Next.js Build & Export
+out/
+build/
+
+# Vercel CLI
+.vercel/
+
+# Debug Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE / AI Assistant Workspace Files
+metadata.json
