@@ -33,7 +33,7 @@ export default function TechStackSection() {
             <h3 className="font-display text-lg font-bold text-white mb-2 uppercase tracking-wider">01_Languages</h3>
             <p className="font-sans text-xs text-slate-400 mb-4">High-concurrency systems design using robust compiled and interpreted languages.</p>
             <div className="flex flex-wrap gap-2">
-              {['Python', 'Java', 'C++', 'SQL'].map(skill => (
+              {['Python', 'SQL', 'Java'].map(skill => (
                 <span key={skill} className="px-3 py-1.5 bg-[#00fbfb]/10 border border-[#00fbfb]/30 rounded-full text-[9px] font-display font-bold tracking-widest text-[#00fbfb] uppercase shadow-[0_0_10px_rgba(0,251,251,0.1)]">{skill}</span>
               ))}
             </div>
@@ -61,7 +61,7 @@ export default function TechStackSection() {
             <h3 className="font-display text-lg font-bold text-white mb-2 uppercase tracking-wider">03_Frameworks</h3>
             <p className="font-sans text-xs text-slate-400 mb-4">Building robust backend architectures and sleek frontend interfaces for comprehensive UX.</p>
             <div className="flex flex-wrap gap-2">
-              {['FastAPI', 'Spring Boot', 'Angular', 'Streamlit', 'LangChain'].map(skill => (
+              {['FastAPI', 'LangChain', 'MinIO', 'Streamlit', 'Claude Code', 'Codex'].map(skill => (
                 <span key={skill} className="px-3 py-1.5 bg-emerald-500/10 border border-emerald-500/30 rounded-full text-[9px] font-display font-bold tracking-widest text-emerald-400 uppercase shadow-[0_0_10px_rgba(52,211,153,0.1)]">{skill}</span>
               ))}
             </div>
@@ -75,7 +75,7 @@ export default function TechStackSection() {
             <h3 className="font-display text-lg font-bold text-white mb-2 uppercase tracking-wider">04_Cloud_Infra</h3>
             <p className="font-sans text-xs text-slate-400 mb-4">Deploying and scaling systems across enterprise cloud environments with high reliability.</p>
             <div className="flex flex-wrap gap-2">
-              {['Azure', 'AWS', 'MinIO', 'Docker/K8s'].map(skill => (
+              {['Azure', 'AWS'].map(skill => (
                 <span key={skill} className="px-3 py-1.5 bg-orange-500/10 border border-orange-500/30 rounded-full text-[9px] font-display font-bold tracking-widest text-orange-400 uppercase shadow-[0_0_10px_rgba(251,146,60,0.1)]">{skill}</span>
               ))}
             </div>

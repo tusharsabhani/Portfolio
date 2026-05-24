@@ -13,18 +13,17 @@ const experiences = [
         title: "Senior Software Engineer",
         period: "Nov 2025 - Present",
         achievements: [
-          "Migrated document processing pipeline from Azure to on-premises infrastructure using MinIO, MinerU and SuryaOCR.",
-          "Reduced operational costs by 30% while ensuring strict client data security on local servers."
+          "Built a financial reconciliation platform for medical practices consolidating data from various payment sources, reducing daily reconciliation from 2 hours to ~2 minutes. Extended with an agentic NL-to-SQL assistant using Azure OpenAI and pgvector, enabling non-technical users to query financial data in plain English.",
+          "Built a domain-agnostic agentic platform that interviews clients via a configurable conversational flow and synthesizes responses into a structured knowledge base, powering downstream agents for competitive intelligence, industry landscape analysis, stakeholder analysis, and strategic recommendations.",
+          "Migrated document processing pipeline from Azure to on-premises infrastructure using MinIO, MinerU and SuryaOCR."
         ]
       },
       {
         title: "Software Engineer",
         period: "Sep 2023 - Oct 2025",
         achievements: [
-          "Built data extraction pipeline using LLMs, OCR engines, and FastAPI. Cut processing from 4 weeks to 1-2 hours.",
-          "Built post-call analysis system using Whisper API for transcription. Satisfaction increased by 78%, revenue grew 45%.",
-          "Built prompt engineering tool with side-by-side output testing, improving workflow efficiency by 70%.",
-          "Built RAG chatbot using Unstructured and Pinecone to answer user queries. Reduced support tickets by 40%."
+          "Built data extraction pipeline using LLMs, OCR, and FastAPI to process finance documents, cutting processing from 4 weeks to 1-2 hours. Also built a RAG chatbot using Pinecone that answers queries from internal docs, reducing support tickets by 40%.",
+          "Built post-call analysis system using Whisper for transcription and LLMs for sentiment analysis. During rollout, satisfaction increased by 78% and revenue grew by 45%."
         ]
       }
     ],
